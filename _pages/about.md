@@ -21,6 +21,7 @@ Developing efficient approaches to identify and characterize immunogenic neoanti
 Selected publications
 ======
 (‡ indicates (co-) first author, § indicates (co-)corresponding author )
+1.Tang YW‡, Chen GN‡, Yi L‡, Yang L‡, Zhao Q, Wang Y§, Xie Z§, Wang HW§. Systematic benchmarking reveals a coverage-fidelity frontier for translon detection from ribosome profiling. Nucleic Acids Research. 2026 Nov 23;54(22):gkag1291.
 1. Yang LD<sup>‡</sup>, Yi L<sup>‡</sup>, Yang JQ, Zhang R, Xie Z<sup>§</sup>, **Wang HW<sup>§</sup>**. _Temporal landscape and translational regulation of A-to-I RNA editing in mouse retina development_. [BMC Biology](https://pubmed.ncbi.nlm.nih.gov/38715001/). 2024;22(1):106.
 1. Li HH<sup>‡</sup>, Xie MZ<sup>‡</sup>, Wang Y<sup>‡</sup>, Yang LD, Xie Z<sup>§</sup>, **Wang HW<sup>§</sup>**. _riboCIRC: a comprehensive database of translatable circRNAs_. [Genome Biology](https://pubmed.ncbi.nlm.nih.gov/33685493/). 2021;22(1):79.
 1. Chen KN<sup>‡</sup>, Chen CY<sup>‡</sup>, Li HH, Yang JQ, Xiang MQ, **Wang HW<sup>§</sup>**, Xie Z<sup>§</sup>. _Widespread translational control regulates retinal development in mouse_. [Nucleic Acids Res](https://pubmed.ncbi.nlm.nih.gov/34469513/). 2021;49(17):9648-9664.
