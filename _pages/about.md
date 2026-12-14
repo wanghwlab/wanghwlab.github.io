@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-The Wang Lab at the Zhongshan Ophthalmic Center, Sun Yat-sen University, focuses on the biology of non-canonical translation. By combining high-resolution ribosome profiling (Ribo-seq) and mass spectrometry (MS) with AI-driven algorithms and experimental validation, we aim to decode the "immune dark matter," particularly micropeptides encoded by non-canonical translons that conventional approaches overlook. Our goal is to provide a scientific basis for precision medicine in oncology and ophthalmology, spanning tumor antigen discovery to the mechanisms of eye disease.
+The Wang Lab at the Zhongshan Ophthalmic Center, Sun Yat-sen University, focuses on the biology of non-canonical translation. By combining high-resolution ribosome profiling (Ribo-seq) and mass spectrometry (MS) with AI-driven algorithms and experimental validation, we aim to decode "the dark matter of genome," particularly micropeptides encoded by non-canonical translons that conventional approaches overlook. Our goal is to provide a scientific basis for precision medicine in oncology and ophthalmology, spanning tumor antigen discovery to the mechanisms of eye disease.
 
 Research Interests
 ====== 
