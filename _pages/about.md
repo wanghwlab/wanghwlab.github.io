@@ -11,10 +11,10 @@ The Wang Lab at the Zhongshan Ophthalmic Center, Sun Yat-sen University, focuses
 
 Research Interests
 ====== 
-**(1) Unraveling the mysteries of non-canonical translatome**<br/>
+**(1) Deciphering the non-canonical translatome**<br/>
 We systematically identify, characterize, and functionally dissect non-canonical translons, including uORFs, dORFs, lncORFs, circORFs, and others.
 
-**(2) Exploring the landscape of cryptic neoantigens and their applications**<br/>
+**(2) Exploring cryptic neoantigens and their applications**<br/>
 We develop efficient approaches to identify and characterize immunogenic neoantigens, and to uncover cryptic neoantigens arising from the translation of non-canonical translons.
 
 
