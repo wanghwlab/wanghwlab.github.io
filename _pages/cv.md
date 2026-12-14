@@ -26,8 +26,8 @@ Work experience
     
 Research interests
 ======
-* Unraveling the mysteries of human non-canonical translatome
-* Exploring the landscape of cryptic neoantigens and their applications
+* Deciphering the non-canonical translatome
+* Exploring cryptic neoantigens and their applications
 
 Publications
 ======
