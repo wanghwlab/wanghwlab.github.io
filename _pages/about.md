@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Laboratory of Computational Translatomics"
+title: "Wang Lab | Computational Translatomics"
 author_profile: true
 redirect_from: 
   - /about/
