@@ -19,6 +19,8 @@ author_profile: true
  
 1. Wang Y<sup>‡</sup>, Tang YW<sup>‡</sup>, Xie Z<sup>§</sup>, **Wang HW<sup>§</sup>**. _RPFdb v3.0: An Enhanced Repository for Ribosome Profiling Data and Related Content_. [Nucleic Acids Research](https://pubmed.ncbi.nlm.nih.gov/39319601/). 2025 Jan 6;53(D1):D293–D298.
 
+1. Zhang YL, Yang Y, Li KC, Chen L, Yang Y, Yang CX, Xie Z, **Wang HW**, Zhao Q<sup>§</sup>. _Enhanced Discovery of Alternative Proteins (AltProts) in Mouse Cardiac Development Using Data-Independent Acquisition (DIA) Proteomics_. [Analytical chemistry](https://pubmed.ncbi.nlm.nih.gov/39813267)). 2025 Jan 28;97(3):1517-1527.
+
 1. Chen JJ, Li YC, Wang Y, Wang H, Yang JQ, Pan X, Zhao Y, Xu H, Jiang PL, Qian PX, **Wang HW**, Xie Z, Lei K<sup>§</sup>. _Fibrillarin homologs regulate translation in divergent cell lineages during planarian homeostasis and regeneration_. [EMBO Journal](https://pubmed.ncbi.nlm.nih.gov/39567829/). 2024 Dec;43(24):6591-6625.
 
 
